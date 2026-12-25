@@ -76,3 +76,22 @@ Dedup │ Already-applied warning │
 │ │ location within 60 days │ │
 ├──────────┼─────────────────────────────────────────────────┼──────────────────────────────────┤
 │ SQL │ UNIQUE + INSERT ... ON CONFLICT │ LEFT JOIN to applications
+
+
+DOM
+document
+|
+---div.toolbar
+   |_div[role=group]
+   |  |
+   |  |-div.dropdown-wrapper (File)
+   |  | |_button
+   |  | |_div[role=menu]
+   |  |
+   |  |_div.dropdown-wrapper (Borders)
+   |    |_button
+   |    |_div[role=menu]
+   |
+   |
+   |___div[role=group]
+       |___ToolbarButtons

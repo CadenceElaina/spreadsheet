@@ -20,6 +20,8 @@ Close the open menu when the mouse is pressed outside the menu group. mousedown,
     if (openMenu === null) return;
 
     const handleClickOutside = (e) => {
+      // .current is null until React attaches the div containing the ref and it goes back to null if the div unmounts (unmount means the div is removed from the page entirely)
+      // !toolbarRef.current.contains(e.target) e.target is the innermost element the mouse was pressed on. returns true if that element passed is the group div or anything inside it. This means the press landed outside both menus and their buttons
       if (toolbarRef.current && !toolbarRef.current.contains(e.target)) {
         setOpenMenu(null);
       }
